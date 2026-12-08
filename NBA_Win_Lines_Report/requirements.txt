@@ -1,0 +1,5 @@
+numpy
+pandas
+tqdm
+nba_api
+requests
